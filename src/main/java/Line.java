@@ -1,11 +1,10 @@
-public class Line {
+class Line {
     private Point p1;
     private Point p2;
 
-    public Line() {
-    }
+    Line() {}
 
-    public Line(Point p1, Point p2) {
+    Line(Point p1, Point p2) {
         this.p1 = p1;
         this.p2 = p2;
     }
@@ -28,10 +27,10 @@ public class Line {
 
     @Override
     public String toString() {
-        return p1 + " -> " + p2;
+        return "Starting point: " + p1 + ", ending point: " + p2;
     }
 
-    public double length() {
+    public double distance() {
         return p1.distance(p2);
     }
 }
